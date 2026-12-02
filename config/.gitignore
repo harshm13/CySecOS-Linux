@@ -1,0 +1,22 @@
+# live-build generated files
+chroot/
+binary/
+cache/
+*.iso
+*.img
+*.log
+*.build
+*.packages
+*.manifest
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
